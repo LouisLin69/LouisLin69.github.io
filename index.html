@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="林毓达的个人网站，展示 UI/前端项目、课程、research 和交互设计实践。"
+    />
+    <title>林毓达 | UI / Frontend Portfolio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Crimson+Pro:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="scene" aria-hidden="true">
+      <div class="scene-grid"></div>
+      <div class="scene-glass scene-glass-a"></div>
+      <div class="scene-glass scene-glass-b"></div>
+      <div class="scene-line scene-line-a"></div>
+      <div class="scene-line scene-line-b"></div>
+    </div>
+
+    <header class="site-header" data-glass>
+      <a class="brand" href="#hero" aria-label="回到首页">
+        <span class="brand-mark">LY</span>
+        <span>林毓达</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#courses">Courses</a>
+        <a href="#life">Life</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切换明暗主题">
+        <i data-lucide="moon"></i>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">UI Design / Frontend Development / Web Interaction</p>
+          <h1>林毓达</h1>
+          <p class="hero-lede">
+            UW Informatics 本科在读，专注把产品需求转化为可上线的网页体验。
+            我擅长 React、JavaScript、响应式布局和 AI Agent 辅助的快速原型迭代。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">
+              <i data-lucide="sparkles"></i>
+              View Work
+            </a>
+            <button class="button secondary" id="copyEmail" type="button">
+              <i data-lucide="mail"></i>
+              Copy Email
+            </button>
+          </div>
+          <dl class="signal-row" aria-label="Profile highlights">
+            <div>
+              <dt>3.8/4.0</dt>
+              <dd>UW Informatics GPA</dd>
+            </div>
+            <div>
+              <dt>500+</dt>
+              <dd>CUUW 活动服务学生</dd>
+            </div>
+            <div>
+              <dt>2027</dt>
+              <dd>Expected Graduation</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="portrait-wrap reveal" data-tilt>
+          <div class="portrait-frame">
+            <img
+              src="assets/profile.jpeg"
+              alt="林毓达个人照片"
+              width="1100"
+              height="1400"
+            />
+          </div>
+          <div class="floating-note" data-glass>
+            <span>Available for</span>
+            <strong>UI / Frontend Internship</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-grid" aria-label="Personal summary">
+        <article class="glass-panel large reveal" data-tilt>
+          <p class="eyebrow">Profile</p>
+          <h2>把交互、信息层级和代码实现放在同一个工作流里。</h2>
+          <p>
+            我关注浏览、筛选、查看详情、实时预览这类真实网页流程，也熟悉 Figma、GitHub、
+            VS Code、Excel 和 Google Sheets。我的工作方式是先把用户路径拆清楚，再用可运行的页面验证设计。
+          </p>
+        </article>
+        <article class="glass-panel reveal">
+          <p class="eyebrow">Skills</p>
+          <div class="tag-cloud">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Vite</span>
+            <span>Figma</span>
+            <span>Responsive UI</span>
+            <span>AI Agent</span>
+            <span>Vibe Coding</span>
+          </div>
+        </article>
+        <article class="glass-panel reveal">
+          <p class="eyebrow">Location</p>
+          <h3>Seattle, WA</h3>
+          <p>中文母语，英文可进行无障碍沟通。正在寻找 UI 设计、前端开发、网页设计相关实习机会。</p>
+        </article>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects & Websites</h2>
+          <p>项目卡片支持筛选和详情查看，突出产品路径、交互责任和可访问链接。</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Project filters">
+          <button class="filter active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" type="button" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button class="filter" type="button" data-filter="design" role="tab" aria-selected="false">Design</button>
+          <button class="filter" type="button" data-filter="research" role="tab" aria-selected="false">Research</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card reveal" data-category="frontend design" data-tilt>
+            <div class="project-topline">
+              <span>2026.05 - Present</span>
+              <i data-lucide="file-text"></i>
+            </div>
+            <div class="project-media resume-media" aria-hidden="true">
+              <div class="resume-sheet">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="resume-editor">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <h3>AI Resume Builder</h3>
+            <p>
+              React 简历生成器，设计登录进入空白工作区、结构化填写、实时预览、模块增删、
+              自动保存与数据导出。
+            </p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>JavaScript</span>
+              <span>Product Flow</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-cta" href="https://louislin69.github.io/ai-resume-builder" target="_blank" rel="noreferrer">
+                <i data-lucide="external-link"></i>
+                Open Resume Builder
+              </a>
+              <a href="https://github.com/LouisLin69/ai-resume-builder" target="_blank" rel="noreferrer">GitHub</a>
+              <button type="button" data-detail="resume">Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="frontend design" data-tilt>
+            <div class="project-topline">
+              <span>2026 Spring</span>
+              <i data-lucide="gamepad-2"></i>
+            </div>
+            <div class="project-media image-media">
+              <img src="assets/projects/playpal-poster.png" alt="PlayPal 项目海报预览" loading="lazy" />
+            </div>
+            <h3>PlayPal</h3>
+            <p>
+              游戏推荐网页，参与“浏览 - 筛选 - 查看详情”的用户路径，并负责详情页信息层级和
+              JavaScript filter 交互逻辑。
+            </p>
+            <div class="project-tags">
+              <span>Filtering</span>
+              <span>Detail Page</span>
+              <span>UX Path</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-cta" href="https://info340-sp26c.github.io/project-group9/" target="_blank" rel="noreferrer">
+                <i data-lucide="external-link"></i>
+                Open PlayPal
+              </a>
+              <a href="https://github.com/info340-sp26c/project-group9" target="_blank" rel="noreferrer">GitHub</a>
+              <button type="button" data-detail="playpal">Details</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design research" data-tilt>
+            <div class="project-topline">
+              <span>2026 Autumn</span>
+              <i data-lucide="route"></i>
+            </div>
+            <div class="project-media image-media">
+              <img src="assets/projects/fashion-overview.png" alt="Fashion supply chain project overview 截图" loading="lazy" />
+            </div>
+            <h3>Fashion Supply Chain Traceability Platform</h3>
+            <p>
+              以 FashionForward 案例为背景，梳理供应商 onboarding、区块链溯源、物流、IoT、
+              analytics dashboard 等需求。
+            </p>
+            <div class="project-tags">
+              <span>Requirements</span>
+              <span>Flow Design</span>
+              <span>Transparency</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-cta" href="#research">
+                <i data-lucide="layers-3"></i>
+                View Case Study
+              </a>
+              <button type="button" data-detail="supply">Details</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section course-campus" id="courses">
+        <div class="uw-lockup reveal" aria-hidden="true">
+          <span>W</span>
+          <small>University of Washington</small>
+        </div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">UW Learning Map</p>
+          <h2>Courses</h2>
+          <p>
+            根据本地 Canvas/Downloads 课程材料重新归类：把技术实现、交互设计、研究方法和社会议题分开，
+            让课程背景和项目能力更容易对应。
+          </p>
+        </div>
+
+        <div class="course-tabs reveal" role="tablist" aria-label="Course categories">
+          <button class="course-tab active" type="button" data-course="build" role="tab" aria-selected="true">Build</button>
+          <button class="course-tab" type="button" data-course="design" role="tab" aria-selected="false">Design</button>
+          <button class="course-tab" type="button" data-course="data" role="tab" aria-selected="false">Data</button>
+          <button class="course-tab" type="button" data-course="research" role="tab" aria-selected="false">Research</button>
+        </div>
+
+        <div class="course-board reveal" id="coursePreview" aria-live="polite">
+          <article class="course-summary">
+            <p class="eyebrow">Build</p>
+            <h3>Frontend & Information Systems</h3>
+            <p>从网页开发、React/Vite 作业、数据库与信息系统课程里训练把需求落成可运行界面。</p>
+          </article>
+          <div class="course-chips" id="courseChips">
+            <span>INFO 340 Web Development</span>
+            <span>INFO 330 Databases</span>
+            <span>INFO 201 Technical Foundations</span>
+            <span>CSE 160 Data Programming</span>
+          </div>
+        </div>
+
+        <div class="course-metrics reveal">
+          <div>
+            <strong>UI + Code</strong>
+            <span>网页开发 / React / 状态与路由</span>
+          </div>
+          <div>
+            <strong>Research</strong>
+            <span>INFO 300 / Interview / Survey / Literature Review</span>
+          </div>
+          <div>
+            <strong>Systems</strong>
+            <span>Databases / BI / Supply Chain / Product Crew</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section life-section" id="life">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Beyond the Work</p>
+          <h2>Life, sport & community</h2>
+          <p>
+            除了 UI、前端和 research，我也把很多时间放在运动、户外、社群和生活记录里。
+            这些部分更接近我真实的节奏：训练、上雪、打球、遛狗、组织朋友一起出发。
+          </p>
+        </div>
+
+        <div class="life-hero reveal" data-glass>
+          <div class="life-hero-copy">
+            <p class="eyebrow">Personal Profile</p>
+            <h3>我喜欢把生活过成一个持续迭代的项目。</h3>
+            <p>
+              健身让我保持纪律，滑雪让我保持冒险，篮球让我保持团队感。作为 UdavSnowby co-founder，
+              我们从朋友局出发，做到了西雅图华人最大的滑雪社群之一，两个群合计 1000+ 成员。
+            </p>
+          </div>
+          <div class="life-stats" aria-label="Life highlights">
+            <div>
+              <strong>1000+</strong>
+              <span>UdavSnowby community members</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>snow groups in Seattle</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>dogs: Cookie & Tiantian</span>
+            </div>
+            <div>
+              <strong>500+</strong>
+              <span>students reached through CUUW events</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="life-filters reveal" role="tablist" aria-label="Life filters">
+          <button class="life-filter active" type="button" data-life-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="life-filter" type="button" data-life-filter="snow" role="tab" aria-selected="false">Snow</button>
+          <button class="life-filter" type="button" data-life-filter="fitness" role="tab" aria-selected="false">Fitness</button>
+          <button class="life-filter" type="button" data-life-filter="basketball" role="tab" aria-selected="false">Basketball</button>
+          <button class="life-filter" type="button" data-life-filter="dogs" role="tab" aria-selected="false">Dogs</button>
+          <button class="life-filter" type="button" data-life-filter="community" role="tab" aria-selected="false">Community</button>
+        </div>
+
+        <div class="life-grid">
+          <article class="life-card tall reveal" data-life-category="dogs campus" data-tilt>
+            <img src="assets/life/dogs-park.jpg" alt="在草地上和 Cookie 散步" loading="lazy" />
+            <div>
+              <span>Daily rhythm</span>
+              <h3>Cookie / 饼饼</h3>
+              <p>一只可卡布，也是日常散步、草地和好天气里的固定队友。</p>
+            </div>
+          </article>
+
+          <article class="life-card reveal" data-life-category="snow community" data-tilt>
+            <img src="assets/life/snow-group.jpg" alt="UdavSnowby 滑雪朋友在雪场合影" loading="lazy" />
+            <div>
+              <span>UdavSnowby</span>
+              <h3>Snow community builder</h3>
+              <p>会单板也会双板，和朋友共同创建面向西雅图华人的滑雪社群。</p>
+            </div>
+          </article>
+
+          <article class="life-card reveal" data-life-category="fitness" data-tilt>
+            <img src="assets/life/gym.jpg" alt="健身训练后的黑白照片" loading="lazy" />
+            <div>
+              <span>Training</span>
+              <h3>Gym discipline</h3>
+              <p>健身是我最稳定的习惯之一，训练身体，也训练长期主义。</p>
+            </div>
+          </article>
+
+          <article class="life-card wide reveal" data-life-category="basketball community" data-tilt>
+            <img src="assets/life/basketball-team.jpg" alt="学校篮球比赛后的团队合影" loading="lazy" />
+            <div>
+              <span>Campus games</span>
+              <h3>Basketball teams</h3>
+              <p>平时喜欢打篮球，也参加过学校里的多场比赛。对我来说，球场是最直接的协作练习。</p>
+            </div>
+          </article>
+
+          <article class="life-card reveal" data-life-category="dogs" data-tilt>
+            <img src="assets/life/dogs-pair.jpg" alt="Cookie 和 Tiantian 穿红色衣服坐在一起" loading="lazy" />
+            <div>
+              <span>Home crew</span>
+              <h3>Cookie & Tiantian</h3>
+              <p>Cookie 是可卡布，Tiantian / 天天 是 Doberman，家里永远有两个不同能量场。</p>
+            </div>
+          </article>
+
+          <article class="life-card reveal" data-life-category="snow" data-tilt>
+            <img src="assets/life/snow-group.jpg" alt="UdavSnowby 滑雪社群活动照片" loading="lazy" />
+            <div>
+              <span>Snow days</span>
+              <h3>From lift to line</h3>
+              <p>雪季的记录，不只是运动，也是和朋友共同计划、出发、复盘的过程。</p>
+            </div>
+          </article>
+
+          <article class="life-card reveal" data-life-category="campus" data-tilt>
+            <img src="assets/life/autumn-portrait.jpg" alt="秋天街道上的个人照片" loading="lazy" />
+            <div>
+              <span>Seattle / UW</span>
+              <h3>Seasonal city life</h3>
+              <p>在 Seattle 和 UW 的四季里积累生活感，也慢慢形成自己的审美和表达方式。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="research">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Research</p>
+          <h2>Research & Inquiry</h2>
+          <p>从简历和本地研究材料整理出的研究方向，方便未来继续扩展为文章或案例页。</p>
+        </div>
+        <div class="research-timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-date">2022</span>
+            <h3>Pricing Strategies of New Energy Automobile and Traditional Vehicles</h3>
+            <p>
+              围绕后补贴时代新能源汽车、Tesla 与传统燃油车的定价策略展开，使用三方博弈视角讨论市场竞争。
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">2026</span>
+            <h3>AI-assisted Web Prototyping</h3>
+            <p>
+              关注 AI Agent / Vibe Coding 如何帮助个人开发者更快完成需求拆解、界面生成、代码迭代和上线验证。
+            </p>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Ongoing</span>
+            <h3>Transparent Systems & Visualized Decisions</h3>
+            <p>
+              从供应链溯源、数据可视化和用户路径设计出发，研究复杂信息如何被普通用户理解和操作。
+            </p>
+          </article>
+        </div>
+        <article class="case-study reveal" data-glass>
+          <div class="case-copy">
+            <p class="eyebrow">Course Case Study</p>
+            <h3>FashionForward Supply Chain Traceability Platform</h3>
+            <p>
+              这个研究型项目从可持续时尚和供应链透明度出发，目标是把供应商、物流、IoT 数据、
+              sustainability metrics 和客户信任连接成一个可追踪平台。
+            </p>
+            <div class="case-points">
+              <span>Supplier onboarding</span>
+              <span>Blockchain traceability</span>
+              <span>IoT condition tracking</span>
+              <span>Analytics dashboard</span>
+              <span>Hybrid cloud architecture</span>
+            </div>
+          </div>
+          <figure class="case-figure">
+            <img src="assets/projects/fashion-overview.png" alt="Fashion Supply Chain 项目 overview 页面截图" loading="lazy" />
+            <figcaption>From project overview: FashionForward platform background and scope.</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card reveal" data-glass>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something shippable.</h2>
+          <p>正在寻找 UI 设计 / 前端开发 / 网页设计实习机会。</p>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:louis042200@gmail.com">
+              <i data-lucide="send"></i>
+              Email Me
+            </a>
+            <a class="button secondary" href="tel:13758049261">
+              <i data-lucide="phone"></i>
+              13758049261
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="detail-modal" id="detailModal">
+      <div class="modal-panel">
+        <button class="icon-button close-modal" id="closeModal" type="button" aria-label="关闭详情">
+          <i data-lucide="x"></i>
+        </button>
+        <p class="eyebrow" id="modalKicker"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalBody"></p>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
